@@ -1,0 +1,16 @@
+# Core Dependencies
+requests
+python-dateutil
+dateparser
+
+# UI Framework
+customtkinter
+
+# Location Services
+geopy
+
+# Task Scheduling
+apscheduler
+
+# Build Tool (install separately for packaging)
+# pyinstaller
